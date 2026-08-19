@@ -6,7 +6,11 @@ LESSONS := \
 	05_buffer_checksum \
 	06_width_views \
 	07_simd_groups \
-	08_atomic_counter
+	08_atomic_counter \
+	09_timestamp_counter \
+	10_cpuid \
+	11_zero_buffer \
+	12_dot_product
 
 .PHONY: all solutions
 

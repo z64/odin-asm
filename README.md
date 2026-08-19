@@ -32,6 +32,10 @@ The exercises target AMD64, which is currently the target supported by Odin
 | 06. Count matches | Count values below a threshold | Width views and named scratch at multiple widths | `setl`, low-byte registers, zero-extension by construction |
 | 07. Vector scaling | Scale four floats or two doubles | `asm` groups, SIMD parameter classes, overloaded templates | SSE vector moves and multiplication |
 | 08. Atomic counter | Atomically add to a shared counter | Tied operands, memory effects, prefixes, side-effecting templates | `lock`, `xadd` |
+| 09. Timestamp counter | Read a high-resolution hardware timestamp | Multiple pinned outputs, volatile hardware observations | `%eax`, `%edx`, `lfence`, `rdtsc` |
+| 10. CPU identification | Query processor identity and capabilities | Inputs tied to pinned outputs, several fixed registers | `cpuid` leaves and subleaves |
+| 11. Buffer clear | Clear a buffer in 64-bit chunks | Side-effect-only templates, scratch registers, inferred memory effects | Wide stores and pointer indexing |
+| 12. Dot product | Compute a buffer dot product four lanes at a time | SIMD scratch, indexed memory, labels, scalar extraction | SSE2 packed arithmetic and horizontal reduction |
 
 ## Learning Approach
 
@@ -68,5 +72,9 @@ declarations.
 - [x] Create Lesson 06 starter, reference, and passing solution.
 - [x] Create Lesson 07 starter, reference, and passing solution.
 - [x] Create Lesson 08 starter, reference, and passing solution.
+- [x] Create Lesson 09 starter, reference, and passing solution.
+- [x] Create Lesson 10 starter, reference, and passing solution.
+- [x] Create Lesson 11 starter, reference, and passing solution.
+- [x] Create Lesson 12 starter, reference, and passing solution.
 - [x] Verify every solution passes.
 - [x] Verify every starter fails for the intended reason.
